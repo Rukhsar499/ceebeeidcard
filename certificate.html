@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    background:#e5e5e5;
+    font-family:'Poppins', sans-serif;
+}
+
+/* Certificate Box */
+.certificate{
+    position:relative;
+    background:#f8f8f8;
+    padding:80px 60px;
+    max-width:1200px;
+    margin:40px auto;
+    overflow:hidden;
+}
+
+/* GOLD BORDER LINES */
+.certificate:before{
+    content:"";
+    position:absolute;
+    top:20px;
+    left:20px;
+    right:20px;
+    bottom:20px;
+    border:4px solid #d4af37;
+}
+
+.certificate:after{
+    content:"";
+    position:absolute;
+    top:35px;
+    left:35px;
+    right:35px;
+    bottom:35px;
+    border:2px solid #d4af37;
+}
+
+/* TOP LEFT RED SHAPES */
+.top-shape{
+    position:absolute;
+    top:0;
+    left:0;
+    width:350px;
+    height:220px;
+    background:#c4002f;
+    clip-path:polygon(0 0, 100% 0, 0 100%);
+    z-index:1;
+}
+
+.top-shape::after{
+    content:"";
+    position:absolute;
+    top:40px;
+    left:0;
+    width:280px;
+    height:170px;
+    background:#ff4d6d;
+    clip-path:polygon(0 0, 100% 0, 0 100%);
+}
+
+/* BOTTOM RIGHT SHAPE */
+.bottom-shape{
+    position:absolute;
+    bottom:0;
+    right:0;
+    width:350px;
+    height:220px;
+    background:#c4002f;
+    clip-path:polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.bottom-shape::after{
+    content:"";
+    position:absolute;
+    bottom:40px;
+    right:0;
+    width:280px;
+    height:170px;
+    background:#ff4d6d;
+    clip-path:polygon(100% 0, 100% 100%, 0 100%);
+}
+
+/* CONTENT */
+.certificate-content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.title{
+    font-size:64px;
+    font-weight:700;
+    letter-spacing:4px;
+    color:#b3002d;
+    font-family:'Playfair Display', serif;
+}
+
+.subtitle{
+    font-size:32px;
+    color:#b3002d;
+    margin-bottom:30px;
+}
+
+.award-text{
+    font-size:22px;
+    margin:20px 0;
+    color:#b3002d;
+}
+
+.name{
+    font-family:'Great Vibes', cursive;
+    font-size:64px;
+    color:#b3002d;
+    margin:20px 0;
+}
+
+.description{
+    max-width:800px;
+    margin:20px auto;
+    font-size:20px;
+    color:#b3002d;
+}
+
+.signature{
+    margin-top:60px;
+    text-align:left;
+}
+
+.signature-line{
+    width:250px;
+    border-bottom:2px solid #b3002d;
+    margin-bottom:10px;
+}
+
+.signature-text{
+    color:#b3002d;
+    font-weight:500;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .title{font-size:40px;}
+    .subtitle{font-size:22px;}
+    .name{font-size:40px;}
+    .description{font-size:16px;}
+    .certificate{padding:50px 20px;}
+}
+
+</style>
+</head>
+<body>
+
+<div class="certificate">
+
+    <div class="top-shape"></div>
+    <div class="bottom-shape"></div>
+
+    <div class="certificate-content">
+
+        <div class="text-end mb-4">
+            <h5 class="fw-bold" style="color:#7a0030;"><img src="assets/img/logo.webp" alt="" width="150"></h5>
+        </div>
+
+        <div class="title">CERTIFICATE</div>
+        <div class="subtitle">OF Internship</div>
+
+        <div class="award-text">This certificate is being awarded to</div>
+
+        <div class="name">Ankita Mondal</div>
+
+        <div class="description">
+            This is to certify that Ankita Mondal has interned with us for three months and she has worked as design intern & we are happy with her performance. We hope that this experience helps her in all her future endeavours.
+        </div>
+
+        <div class="signature">
+            <div class="signature-line"></div>
+            <div class="signature-text">SIGNATURE</div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
